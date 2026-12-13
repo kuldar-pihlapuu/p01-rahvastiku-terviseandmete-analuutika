@@ -174,3 +174,42 @@ Analüüs viidi läbi tehisaru juhendamisel. Tehisaru kasutamine ei asenda anal�
 Iseseisev professionaalse arengu ja rahvastiku terviseandmete analüüsi portfoolioprojekt.
 
 Projekt ei ole Tervise Arengu Instituudi tellitud uuring ega eelretsenseeritud teaduspublikatsioon.
+
+
+---
+
+## Analüütiline töömetoodika
+
+Projekt demonstreerib terviklikku andmeanalüüsi tööprotsessi:
+
+1. Andmeallikate tuvastamine ja andmete hankimine.
+2. Andmekvaliteedi kontroll ja andmete ettevalmistamine.
+3. Statistilise metoodika valimine ja rakendamine.
+4. Tulemuste usaldusväärsuse hindamine.
+5. Visualiseerimine ja sisuline tõlgendamine.
+6. Dokumenteerimine ja versioonihaldus.
+
+Rakendatud töömetoodika on ülekantav ka majandus-, sotsiaal- ja teiste valdkondade andmeanalüüsi.
+
+## Projekti visualiseeringud
+
+### 1. Keskmine kehamassiindeks
+
+![Keskmine kehamassiindeks](05_Tulemused/02_Visualiseeringud/01_KMI_keskmine.png)
+
+### 2. Rasvumise osakaal
+
+![Rasvumise osakaal](05_Tulemused/02_Visualiseeringud/02_Rasvumise_osakaal.png)
+
+### 3. Energiatarbimine
+
+![Energiatarbimine](05_Tulemused/02_Visualiseeringud/03_Energiatarbimine.png)
+
+## Analüüsiaruanne ja projektimaterjalid
+
+- [Teaduslik analüüsiaruanne V1.0 (PDF)](07_Aruanne/P01_Analyysiaruanne_v1.0.pdf)
+- [R-i lähtekood](03_R_kood/)
+- [Andmesõnastik ja metoodiline dokumentatsioon](04_Metainfo/)
+- [Statistilised tulemused](05_Tulemused/01_Kirjeldav_statistika/)
+- [Analüüsi kordamise juhend](KASUTUSJUHEND.md)
+
