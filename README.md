@@ -94,6 +94,7 @@ P01/
 │   ├── 01_Kirjeldav_statistika/
 │   └── 02_Visualiseeringud/
 └── 07_Aruanne/
+```
 
 ### R-i analüüsiskriptid
 
