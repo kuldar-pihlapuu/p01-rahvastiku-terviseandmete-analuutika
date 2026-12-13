@@ -87,11 +87,13 @@ P01/
 ├── README.md
 ├── KASUTUSJUHEND.md
 ├── CHANGELOG.md
+├── .gitignore
 ├── 03_R_kood/
 ├── 04_Metainfo/
 ├── 05_Tulemused/
-└── 06_Aruanded/
-```
+│   ├── 01_Kirjeldav_statistika/
+│   └── 02_Visualiseeringud/
+└── 07_Aruanne/
 
 ### R-i analüüsiskriptid
 
