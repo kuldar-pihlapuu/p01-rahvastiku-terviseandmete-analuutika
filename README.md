@@ -4,12 +4,29 @@
 
 **Autor:** Kuldar Pihlapuu  
 **Analüüsitase:** I – kirjeldav rahvastikuanalüüs  
-**Sihtversioon:** V1.0  
-**Kuupäev:** 13.12.2026  
+**Avaldatud versioon:** V1.0
+**Viimati uuendatud:** 14.12.2026
 **Töövahendid:** R, RStudio, GitHub
 
 ---
+## Projekti hetkeseis – 14.12.2026
 
+**Avaldatud versioon:** [V1.0 – kirjeldav rahvastikuanalüüs](https://github.com/kuldar-pihlapuu/p01-rahvastiku-terviseandmete-analuutika/releases/tag/v1.0.0)
+
+**Arendamisel:** V1.1 – metoodilised täiendused ja kvaliteedikontroll.
+
+14.12.2026 rakendati täiendavalt järgmised meetodid:
+
+- Pika ja laia andmeformaadi (long/wide) teisendamine.
+- Kehamassiindeksi (KMI) arvutamine algtunnustest ja vastavuse kontroll 4614 uuringuosalejal.
+- Puhkeoleku energiakulu (REE) hindamine.
+- Kolme kaalutud arvutusmeetodi omavahelise vastavuse kontroll.
+
+Tehnilises teostuses kasutati tehisaru töövahendina. Teaduslik valideerimine, korratavuse kontroll ja iseseisva rakendamisoskuse hindamine jätkuvad.
+
+V1.1 tulemusi ei käsitleta veel lõplike valideeritud uurimistulemustena. Projekti ametlik avalik väljalase on jätkuvalt v1.0.0.
+
+---
 ## 1. Projekti eesmärk
 
 Projekti eesmärk on viia tegelikel rahvastiku tervise- ja toitumisandmetel läbi teaduslikult põhjendatud, dokumenteeritud ja korratav statistiline analüüs.
